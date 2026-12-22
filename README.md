@@ -4,7 +4,9 @@ Write scenes in Obsidian as a chain of blocks: Perception, CyberPerception, Refl
 
 Commands insert the next block, jump between blocks, change the type of a block, and switch the colors on or off.
 
-Each block is a `<span>` with its type as the class. The colors come from a CSS snippet in your vault, for example `.Speech { color: orange; }`.
+Each block is a `<span>` with its type as the class. The plugin colors each type and adds the quotation marks around speech and direct thoughts, so don't type those. With the colors off, thoughts keep their color and speech is in italics.
+
+To change the looks, use a CSS snippet in your vault, for example `span.Speech { color: orange; }`.
 
 ## Development
 

@@ -18,7 +18,7 @@ const copyToVault = {
 			}
 			const target = join(vault, ".obsidian", "plugins", JSON.parse(readFileSync("manifest.json", "utf8")).id);
 			mkdirSync(target, { recursive: true });
-			for (const file of ["main.js", "manifest.json"]) copyFileSync(file, join(target, file));
+			for (const file of ["main.js", "manifest.json", "styles.css"]) copyFileSync(file, join(target, file));
 			writeFileSync(join(target, ".hotreload"), ""); // for the "Hot Reload" plugin
 			console.log(`Copied to ${target}`);
 		});

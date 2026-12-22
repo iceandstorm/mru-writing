@@ -25,4 +25,4 @@ jobs:
           TAG: ${{ github.ref_name }}
         run: |
           test "$TAG" = "$(node -p "require('./manifest.json').version")"
-          gh release create "$TAG" main.js manifest.json --title "$TAG" --generate-notes
+          gh release create "$TAG" main.js manifest.json styles.css --title "$TAG" --generate-notes

@@ -1,0 +1,28 @@
+/* Blocks while the colors are on. A CSS snippet in the vault can override all of this. */
+span.Perception { color: #1f77b4; border-style: dashed; }
+span.CyberPerception { color: #ff7f0e; }
+span.Reflex { color: #2ca02c; }
+span.Emotion { color: #d62728; }
+span.DirectThought { color: #9467bd; }
+span.SelfReflection { color: #8c564b; }
+span.CyberneticInteraction { color: #e377c2; }
+span.Speech { color: #bcbd22; }
+span.PhysicalAction { color: #17becf; }
+span.Input { color: #7f7f7f; background-color: #81818146; }
+span.Chances { color: #ffbb78; background-color: #81818146; }
+span.Action { color: #98df8a; background-color: #81818146; }
+span.Evaluation { color: #c5b0d5; background-color: #81818146; }
+
+/* Blocks while the colors are off: only thoughts and speech still stand out. */
+span._DirectThought { color: #9467bd; }
+span._SelfReflection { color: #8c564b; }
+span._Speech { color: inherit; font-style: italic; }
+
+/* Speech is a paragraph of its own. */
+span.Speech, span._Speech { display: block; margin-left: 2em; padding-left: 1.5em; }
+
+/* Quotation marks, so that they don't have to be typed. */
+span.Speech::before, span._Speech::before,
+span.Speech::after, span._Speech::after { content: '"'; }
+span.DirectThought::before, span._DirectThought::before { content: "“"; }
+span.DirectThought::after, span._DirectThought::after { content: "”"; }
